@@ -24436,5 +24436,3499 @@
         "pushShare": 0.7759127631120967
       }
     ]
+  },
+  {
+    "runId": "dba5127feabf4ae1b6dbc31657041f97",
+    "timestampUtc": "2026-12-11T16:54:02.7763512Z",
+    "scenario": "B",
+    "parameters": {
+      "opponentRange": "AA,KK,QQ,JJ,TT,99,88,77,66,55,44,33,22,AKs,AKo,AQs,AQo,AJs,AJo,ATs,ATo,A9s,A9o,A8s,A8o,A7s,A7o,A6s,A6o,A5s,A5o,A4s,A4o,A3s,A3o,A2s,A2o,KQs,KQo,KJs,KJo,KTs,KTo,K9s,K9o,K8s,K8o,K7s,K7o,K6s,K6o,K5s,K5o,K4s,K4o,K3s,K3o,K2s,K2o,QJs,QJo,QTs,QTo,Q9s,Q9o,Q8s,Q8o,Q7s,Q7o,Q6s,Q6o,Q5s,Q5o,Q4s,Q4o,Q3s,Q3o,Q2s,Q2o,JTs,JTo,J9s,J9o,J8s,J8o,J7s,J7o,J6s,J6o,J5s,J5o,J4s,J4o,J3s,J3o,J2s,T9s,T9o,T8s,T8o,T7s,T7o,T6s,T6o,T5s,T4s,T3s,98s,98o,97s,97o,96s,95s,87s,86s,76s",
+      "iterations": 50000,
+      "seed": 7,
+      "stack": 10,
+      "foldProbability": 0.5327349923325129,
+      "sbPushRange": "AA,KK,QQ,JJ,TT,99,88,77,66,55,44,33,22,AKs,AKo,AQs,AQo,AJs,AJo,ATs,ATo,A9s,A9o,A8s,A8o,A7s,A7o,A6s,A6o,A5s,A5o,A4s,A4o,A3s,A3o,A2s,A2o,KQs,KQo,KJs,KJo,KTs,KTo,K9s,K9o,K8s,K8o,K7s,K7o,K6s,K6o,K5s,K5o,K4s,K4o,K3s,K3o,K2s,K2o,QJs,QJo,QTs,QTo,Q9s,Q9o,Q8s,Q8o,Q7s,Q7o,Q6s,Q6o,Q5s,Q5o,Q4s,Q4o,Q3s,Q3o,Q2s,Q2o,JTs,JTo,J9s,J9o,J8s,J8o,J7s,J7o,J6s,J6o,J5s,J5o,J4s,J4o,J3s,J3o,J2s,J2o,T9s,T9o,T8s,T8o,T7s,T7o,T6s,T6o,T5s,T5o,T4s,T4o,T3s,T3o,T2s,T2o,98s,98o,97s,97o,96s,96o,95s,95o,94s,94o,93s,93o,92s,92o,87s,87o,86s,86o,85s,85o,84s,84o,83s,83o,82s,82o,76s,76o,75s,75o,74s,74o,73s,73o,72s,72o,65s,65o,64s,64o,63s,63o,62s,62o,54s,54o,53s,53o,52s,52o,43s,43o,42s,42o,32s,32o",
+      "initialCallRange": "AA,KK",
+      "resultCallRange": "AA,KK,QQ,JJ,TT,99,88,77,66,55,44,33,22,AKs,AKo,AQs,AQo,AJs,AJo,ATs,ATo,A9s,A9o,A8s,A8o,A7s,A7o,A6s,A6o,A5s,A5o,A4s,A4o,A3s,A3o,A2s,A2o,KQs,KQo,KJs,KJo,KTs,KTo,K9s,K9o,K8s,K8o,K7s,K7o,K6s,K6o,K5s,K5o,K4s,K4o,K3s,K3o,K2s,K2o,QJs,QJo,QTs,QTo,Q9s,Q9o,Q8s,Q8o,Q7s,Q7o,Q6s,Q6o,Q5s,Q5o,Q4s,Q4o,Q3s,Q3o,Q2s,Q2o,JTs,JTo,J9s,J9o,J8s,J8o,J7s,J7o,J6s,J6o,J5s,J5o,J4s,J4o,J3s,J3o,J2s,T9s,T9o,T8s,T8o,T7s,T7o,T6s,T6o,T5s,T4s,T3s,98s,98o,97s,97o,96s,95s,87s,86s,76s"
+    },
+    "cells": [
+      {
+        "hand": "AA",
+        "equity": 0.85698,
+        "ev": 3.868820241075303,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.001555812971754659
+      },
+      {
+        "hand": "AKs",
+        "equity": 0.67093,
+        "ev": 2.1301271475445853,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0020640842790153255
+      },
+      {
+        "hand": "AQs",
+        "equity": 0.65107,
+        "ev": 1.9445294864990583,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0020939782226412807
+      },
+      {
+        "hand": "AJs",
+        "equity": 0.62952,
+        "ev": 1.743138268194371,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002118768787674463
+      },
+      {
+        "hand": "ATs",
+        "equity": 0.6148,
+        "ev": 1.6055754499370631,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021296736628409066
+      },
+      {
+        "hand": "A9s",
+        "equity": 0.58582,
+        "ev": 1.3347486514929878,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002151416074082946
+      },
+      {
+        "hand": "A8s",
+        "equity": 0.56779,
+        "ev": 1.1662528897280922,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021556166754933574
+      },
+      {
+        "hand": "A7s",
+        "equity": 0.55446,
+        "ev": 1.041680038683939,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021577245615475743
+      },
+      {
+        "hand": "A6s",
+        "equity": 0.54398,
+        "ev": 0.9437412930768345,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021548568537518224
+      },
+      {
+        "hand": "A5s",
+        "equity": 0.54103,
+        "ev": 0.9161726576244531,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002150237952521778
+      },
+      {
+        "hand": "A4s",
+        "equity": 0.52463,
+        "ev": 0.7629097351095177,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021527795872311275
+      },
+      {
+        "hand": "A3s",
+        "equity": 0.52328,
+        "ev": 0.7502935799024941,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002153010343930289
+      },
+      {
+        "hand": "A2s",
+        "equity": 0.51736,
+        "ev": 0.6949694029946648,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021538489708676847
+      },
+      {
+        "hand": "AKo",
+        "equity": 0.65806,
+        "ev": 2.0098531345709727,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0020825531130200187
+      },
+      {
+        "hand": "KK",
+        "equity": 0.79584,
+        "ev": 3.297448589699501,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0017920485810274049
+      },
+      {
+        "hand": "KQs",
+        "equity": 0.58451,
+        "ev": 1.3225063082920991,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021672459798331017
+      },
+      {
+        "hand": "KJs",
+        "equity": 0.56498,
+        "ev": 1.13999259629718,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021779914749459643
+      },
+      {
+        "hand": "KTs",
+        "equity": 0.5526,
+        "ev": 1.0242977803987092,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002178981358156876
+      },
+      {
+        "hand": "K9s",
+        "equity": 0.52062,
+        "ev": 0.7254350814945845,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021835273453367503
+      },
+      {
+        "hand": "K8s",
+        "equity": 0.50108,
+        "ev": 0.5428279164981303,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021786398512448147
+      },
+      {
+        "hand": "K7s",
+        "equity": 0.48312,
+        "ev": 0.3749863257439692,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021714040646347325
+      },
+      {
+        "hand": "K6s",
+        "equity": 0.47353,
+        "ev": 0.2853648972733457,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021614301324827394
+      },
+      {
+        "hand": "K5s",
+        "equity": 0.46098,
+        "ev": 0.16808138034880582,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021560245269558547
+      },
+      {
+        "hand": "K4s",
+        "equity": 0.45649,
+        "ev": 0.12612098266026533,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021505185636496726
+      },
+      {
+        "hand": "K3s",
+        "equity": 0.44745,
+        "ev": 0.04163946927398382,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021463368992871794
+      },
+      {
+        "hand": "K2s",
+        "equity": 0.43975,
+        "ev": -0.030319341906809183,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002142613022879147
+      },
+      {
+        "hand": "AQo",
+        "equity": 0.63162,
+        "ev": 1.7627633985164055,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002118681969590001
+      },
+      {
+        "hand": "KQo",
+        "equity": 0.56427,
+        "ev": 1.1333574331883014,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002178711150576311
+      },
+      {
+        "hand": "QQ",
+        "equity": 0.74389,
+        "ev": 2.8119602467329816,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.001943535156506846
+      },
+      {
+        "hand": "QJs",
+        "equity": 0.51259,
+        "ev": 0.6503923212631858,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002200187868008796
+      },
+      {
+        "hand": "QTs",
+        "equity": 0.49448,
+        "ev": 0.48114893548602217,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021984283599301288
+      },
+      {
+        "hand": "Q9s",
+        "equity": 0.46878,
+        "ev": 0.24097472154493327,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021907994486133325
+      },
+      {
+        "hand": "Q8s",
+        "equity": 0.44539,
+        "ev": 0.02238815095808344,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021790708857213664
+      },
+      {
+        "hand": "Q7s",
+        "equity": 0.42915,
+        "ev": -0.1293795235323163,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002167117781291446
+      },
+      {
+        "hand": "Q6s",
+        "equity": 0.42222,
+        "ev": -0.19414245359503013,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021659869025424045
+      },
+      {
+        "hand": "Q5s",
+        "equity": 0.4173,
+        "ev": -0.24012133034951078,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021615058737261953
+      },
+      {
+        "hand": "Q4s",
+        "equity": 0.40574,
+        "ev": -0.3481530001222344,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021481604548698866
+      },
+      {
+        "hand": "Q3s",
+        "equity": 0.39754,
+        "ev": -0.4247844613797017,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021429724250713756
+      },
+      {
+        "hand": "Q2s",
+        "equity": 0.39611,
+        "ev": -0.4381482405989918,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021422719585951016
+      },
+      {
+        "hand": "AJo",
+        "equity": 0.61114,
+        "ev": 1.571371651375803,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021378609442590834
+      },
+      {
+        "hand": "KJo",
+        "equity": 0.54452,
+        "ev": 0.9487877551596433,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021858762437748074
+      },
+      {
+        "hand": "QJo",
+        "equity": 0.48015,
+        "ev": 0.3472307842885204,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021969333354295495
+      },
+      {
+        "hand": "JJ",
+        "equity": 0.70568,
+        "ev": 2.454876327873488,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002028693437644357
+      },
+      {
+        "hand": "JTs",
+        "equity": 0.46551,
+        "ev": 0.21041559004348026,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002197272253979275
+      },
+      {
+        "hand": "J9s",
+        "equity": 0.44466,
+        "ev": 0.015566081846138169,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021883430866546723
+      },
+      {
+        "hand": "J8s",
+        "equity": 0.42311,
+        "ev": -0.18582513645854914,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021769137183330766
+      },
+      {
+        "hand": "J7s",
+        "equity": 0.40791,
+        "ev": -0.3278736987894646,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021678059474160767
+      },
+      {
+        "hand": "J6s",
+        "equity": 0.39037,
+        "ev": -0.4917902634792197,
+        "heroAction": "Indifferent",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.881578947368421,
+        "equityStdError": 0.0021509109210647954
+      },
+      {
+        "hand": "J5s",
+        "equity": 0.38792,
+        "ev": -0.5146862488549262,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.42105263157894735,
+        "equityStdError": 0.0021460786530487883
+      },
+      {
+        "hand": "J4s",
+        "equity": 0.37814,
+        "ev": -0.6060832843546871,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.002138292368663621
+      },
+      {
+        "hand": "J3s",
+        "equity": 0.37735,
+        "ev": -0.6134660714758329,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.0021373186268355622
+      },
+      {
+        "hand": "J2s",
+        "equity": 0.36947,
+        "ev": -0.6871070366842289,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002127869577436261
+      },
+      {
+        "hand": "ATo",
+        "equity": 0.59252,
+        "ev": 1.3973621625204313,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021512539482522737
+      },
+      {
+        "hand": "KTo",
+        "equity": 0.52679,
+        "ev": 0.7830955834407525,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021866050267094093
+      },
+      {
+        "hand": "QTo",
+        "equity": 0.46989,
+        "ev": 0.2513480047151522,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002193140204200157
+      },
+      {
+        "hand": "JTo",
+        "equity": 0.44009,
+        "ev": -0.027141939854670172,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021856832758264965
+      },
+      {
+        "hand": "TT",
+        "equity": 0.67389,
+        "ev": 2.1577892359985,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002087254773775787
+      },
+      {
+        "hand": "T9s",
+        "equity": 0.4303,
+        "ev": -0.11863242835596421,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021859857663478538
+      },
+      {
+        "hand": "T8s",
+        "equity": 0.41225,
+        "ev": -0.2873150961239266,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021744409198380804
+      },
+      {
+        "hand": "T7s",
+        "equity": 0.39595,
+        "ev": -0.43964348862352765,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002162143715692587
+      },
+      {
+        "hand": "T6s",
+        "equity": 0.39096,
+        "ev": -0.48627653638874335,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.0021590504389606
+      },
+      {
+        "hand": "T5s",
+        "equity": 0.37537,
+        "ev": -0.6319697657794656,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021418074163612787
+      },
+      {
+        "hand": "T4s",
+        "equity": 0.3675,
+        "ev": -0.7055172779863281,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021329711651402665
+      },
+      {
+        "hand": "T3s",
+        "equity": 0.36237,
+        "ev": -0.753458667773012,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.00212672285947239
+      },
+      {
+        "hand": "T2s",
+        "equity": 0.3577,
+        "ev": -0.7971012194891556,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002121392044409548
+      },
+      {
+        "hand": "A9o",
+        "equity": 0.56366,
+        "ev": 1.127656800094758,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021631092595690527
+      },
+      {
+        "hand": "K9o",
+        "equity": 0.49449,
+        "ev": 0.48124238848755546,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021816938359357106
+      },
+      {
+        "hand": "Q9o",
+        "equity": 0.44539,
+        "ev": 0.02238815095808344,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021804472121564646
+      },
+      {
+        "hand": "J9o",
+        "equity": 0.41163,
+        "ev": -0.29310918221900406,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002163378946502282
+      },
+      {
+        "hand": "T9o",
+        "equity": 0.40172,
+        "ev": -0.38572110673869997,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002164050483304372
+      },
+      {
+        "hand": "99",
+        "equity": 0.64282,
+        "ev": 1.8674307602339226,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021347927531266304
+      },
+      {
+        "hand": "98s",
+        "equity": 0.41346,
+        "ev": -0.27600728293837407,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002180392544986568
+      },
+      {
+        "hand": "97s",
+        "equity": 0.39627,
+        "ev": -0.436652992574456,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.8947368421052629,
+        "equityStdError": 0.002167532169522316
+      },
+      {
+        "hand": "96s",
+        "equity": 0.3851,
+        "ev": -0.5410399952873726,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021585302835632632
+      },
+      {
+        "hand": "95s",
+        "equity": 0.3743,
+        "ev": -0.6419692369435495,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021457125347179276
+      },
+      {
+        "hand": "94s",
+        "equity": 0.35483,
+        "ev": -0.8239222309292695,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002121816076871245
+      },
+      {
+        "hand": "93s",
+        "equity": 0.35623,
+        "ev": -0.8108388107145796,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002123580451473096
+      },
+      {
+        "hand": "92s",
+        "equity": 0.35051,
+        "ev": -0.8642939275917405,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021155718637962213
+      },
+      {
+        "hand": "A8o",
+        "equity": 0.5462,
+        "ev": 0.9644878594172708,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002164256195577964
+      },
+      {
+        "hand": "K8o",
+        "equity": 0.46722,
+        "ev": 0.22639605330570844,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021722807848149287
+      },
+      {
+        "hand": "Q8o",
+        "equity": 0.41692,
+        "ev": -0.24367254440778374,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021567677911509386
+      },
+      {
+        "hand": "J8o",
+        "equity": 0.39572,
+        "ev": -0.4417929076587981,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002154810083540989
+      },
+      {
+        "hand": "T8o",
+        "equity": 0.38488,
+        "ev": -0.5430959613211097,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.002150497664449812
+      },
+      {
+        "hand": "98o",
+        "equity": 0.3807,
+        "ev": -0.5821593159621115,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.002149614527503091
+      },
+      {
+        "hand": "88",
+        "equity": 0.61343,
+        "ev": 1.5927723887269747,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002168886069699297
+      },
+      {
+        "hand": "87s",
+        "equity": 0.40059,
+        "ev": -0.3962812959119846,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9407894736842104,
+        "equityStdError": 0.002175304042416494
+      },
+      {
+        "hand": "86s",
+        "equity": 0.39157,
+        "ev": -0.48057590329519995,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3739495798319328,
+        "equityStdError": 0.002166576235227291
+      },
+      {
+        "hand": "85s",
+        "equity": 0.37414,
+        "ev": -0.6434644849680862,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002147667911374836
+      },
+      {
+        "hand": "84s",
+        "equity": 0.35954,
+        "ev": -0.7799058672069918,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021306596542412033
+      },
+      {
+        "hand": "83s",
+        "equity": 0.34767,
+        "ev": -0.8908345800272537,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002113977483327578
+      },
+      {
+        "hand": "82s",
+        "equity": 0.34331,
+        "ev": -0.9315800886958583,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021066925834285414
+      },
+      {
+        "hand": "A7o",
+        "equity": 0.53238,
+        "ev": 0.835335811297977,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021614171616055355
+      },
+      {
+        "hand": "K7o",
+        "equity": 0.45536,
+        "ev": 0.11556079348697984,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021584806204299764
+      },
+      {
+        "hand": "Q7o",
+        "equity": 0.39604,
+        "ev": -0.43880241160972644,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002140452755554295
+      },
+      {
+        "hand": "J7o",
+        "equity": 0.37335,
+        "ev": -0.6508472720892318,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.368421052631579,
+        "equityStdError": 0.0021303019301794463
+      },
+      {
+        "hand": "T7o",
+        "equity": 0.36732,
+        "ev": -0.7071994320139314,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002130073026030311
+      },
+      {
+        "hand": "97o",
+        "equity": 0.36799,
+        "ev": -0.7009380809111867,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021358507520818732
+      },
+      {
+        "hand": "87o",
+        "equity": 0.36954,
+        "ev": -0.6864528656734947,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002141703879136917
+      },
+      {
+        "hand": "77",
+        "equity": 0.58159,
+        "ev": 1.2952180318443194,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021967380251543475
+      },
+      {
+        "hand": "76s",
+        "equity": 0.39444,
+        "ev": -0.453754891855086,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.47368421052631576,
+        "equityStdError": 0.0021710449089597235
+      },
+      {
+        "hand": "75s",
+        "equity": 0.38657,
+        "ev": -0.5273024040619481,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002162652594228871
+      },
+      {
+        "hand": "74s",
+        "equity": 0.36835,
+        "ev": -0.6975737728559808,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021432585987576076
+      },
+      {
+        "hand": "73s",
+        "equity": 0.35452,
+        "ev": -0.8268192739768079,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021230170833110885
+      },
+      {
+        "hand": "72s",
+        "equity": 0.33802,
+        "ev": -0.9810167265070786,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002100461337601008
+      },
+      {
+        "hand": "A6o",
+        "equity": 0.51592,
+        "ev": 0.681512170773841,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021618567354223287
+      },
+      {
+        "hand": "K6o",
+        "equity": 0.44362,
+        "ev": 0.005846969686654768,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021474445609521208
+      },
+      {
+        "hand": "Q6o",
+        "equity": 0.38793,
+        "ev": -0.5145927958533931,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526315,
+        "equityStdError": 0.0021335410335746627
+      },
+      {
+        "hand": "J6o",
+        "equity": 0.35377,
+        "ev": -0.8338282490918203,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021047385444484096
+      },
+      {
+        "hand": "T6o",
+        "equity": 0.34975,
+        "ev": -0.871396355708286,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002107246440203707
+      },
+      {
+        "hand": "96o",
+        "equity": 0.35177,
+        "ev": -0.852518849398519,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002116021477428303
+      },
+      {
+        "hand": "86o",
+        "equity": 0.35827,
+        "ev": -0.7917743984017462,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021278258140303443
+      },
+      {
+        "hand": "76o",
+        "equity": 0.36279,
+        "ev": -0.7495336417086054,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002134867553547391
+      },
+      {
+        "hand": "66",
+        "equity": 0.56397,
+        "ev": 1.1305538431422955,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0022082921711327652
+      },
+      {
+        "hand": "65s",
+        "equity": 0.39156,
+        "ev": -0.4806693562967328,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.27554179566563475,
+        "equityStdError": 0.002169172522919439
+      },
+      {
+        "hand": "64s",
+        "equity": 0.37888,
+        "ev": -0.5991677622412077,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021548298721327298
+      },
+      {
+        "hand": "63s",
+        "equity": 0.36037,
+        "ev": -0.7721492680797113,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021333682961940125
+      },
+      {
+        "hand": "62s",
+        "equity": 0.34114,
+        "ev": -0.9518593900286272,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021048417078660103
+      },
+      {
+        "hand": "A5o",
+        "equity": 0.51201,
+        "ev": 0.6449720471742432,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021531623069704717
+      },
+      {
+        "hand": "K5o",
+        "equity": 0.4378,
+        "ev": -0.048542677205841045,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021406342159035314
+      },
+      {
+        "hand": "Q5o",
+        "equity": 0.37923,
+        "ev": -0.5958969071875355,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.4736842105263158,
+        "equityStdError": 0.0021207739378919935
+      },
+      {
+        "hand": "J5o",
+        "equity": 0.35126,
+        "ev": -0.8572849524767279,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002100908499752068
+      },
+      {
+        "hand": "T5o",
+        "equity": 0.33249,
+        "ev": -1.0326962363551027,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020823051452403315
+      },
+      {
+        "hand": "95o",
+        "equity": 0.33687,
+        "ev": -0.9917638216834306,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020946502842231836
+      },
+      {
+        "hand": "85o",
+        "equity": 0.33978,
+        "ev": -0.9645689982371828,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002101732470507974
+      },
+      {
+        "hand": "75o",
+        "equity": 0.35363,
+        "ev": -0.8351365911132891,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002122476515802048
+      },
+      {
+        "hand": "65o",
+        "equity": 0.3568,
+        "ev": -0.8055119896271703,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021265384180194974
+      },
+      {
+        "hand": "55",
+        "equity": 0.54456,
+        "ev": 0.949161567165778,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0022168415405094503
+      },
+      {
+        "hand": "54s",
+        "equity": 0.38535,
+        "ev": -0.5387036702490349,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021634003688691377
+      },
+      {
+        "hand": "53s",
+        "equity": 0.36766,
+        "ev": -0.7040220299617923,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002141871667557327
+      },
+      {
+        "hand": "52s",
+        "equity": 0.3572,
+        "ev": -0.8017738695658303,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021291439277506116
+      },
+      {
+        "hand": "A4o",
+        "equity": 0.50311,
+        "ev": 0.5617988758094301,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021529048418323466
+      },
+      {
+        "hand": "K4o",
+        "equity": 0.42346,
+        "ev": -0.18255428140487606,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021281736654847998
+      },
+      {
+        "hand": "Q4o",
+        "equity": 0.37144,
+        "ev": -0.6686967953821301,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.368421052631579,
+        "equityStdError": 0.0021114297740426544
+      },
+      {
+        "hand": "J4o",
+        "equity": 0.34652,
+        "ev": -0.9015816752036059,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002094556166664123
+      },
+      {
+        "hand": "T4o",
+        "equity": 0.331,
+        "ev": -1.0466207335835935,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020804005771320163
+      },
+      {
+        "hand": "94o",
+        "equity": 0.31684,
+        "ev": -1.1789501837550258,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020615366323851084
+      },
+      {
+        "hand": "84o",
+        "equity": 0.32628,
+        "ev": -1.090730550307404,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020802196466420475
+      },
+      {
+        "hand": "74o",
+        "equity": 0.33176,
+        "ev": -1.0395183054670478,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020901658842944685
+      },
+      {
+        "hand": "64o",
+        "equity": 0.34116,
+        "ev": -0.9516724840255604,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021061542692110934
+      },
+      {
+        "hand": "54o",
+        "equity": 0.35103,
+        "ev": -0.8594343715119983,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021195161308592532
+      },
+      {
+        "hand": "44",
+        "equity": 0.51888,
+        "ev": 0.7091742592277566,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0022223342879489905
+      },
+      {
+        "hand": "43s",
+        "equity": 0.36459,
+        "ev": -0.7327121014325757,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002138053802756439
+      },
+      {
+        "hand": "42s",
+        "equity": 0.34461,
+        "ev": -0.9194311984965033,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002111319045374769
+      },
+      {
+        "hand": "A3o",
+        "equity": 0.49904,
+        "ev": 0.5237635041852973,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021527829099760964
+      },
+      {
+        "hand": "K3o",
+        "equity": 0.41846,
+        "ev": -0.2292807821716255,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0021270907498978893
+      },
+      {
+        "hand": "Q3o",
+        "equity": 0.36748,
+        "ev": -0.7057041839893952,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.002107666443523914
+      },
+      {
+        "hand": "J3o",
+        "equity": 0.33653,
+        "ev": -0.9949412237355697,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002079985026088932
+      },
+      {
+        "hand": "T3o",
+        "equity": 0.32468,
+        "ev": -1.1056830305527636,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020702037742389846
+      },
+      {
+        "hand": "93o",
+        "equity": 0.31666,
+        "ev": -1.180632337782629,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0020599547947164096
+      },
+      {
+        "hand": "83o",
+        "equity": 0.30675,
+        "ev": -1.2732442623023246,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.002044229030086049
+      },
+      {
+        "hand": "73o",
+        "equity": 0.31934,
+        "ev": -1.1555869333716515,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.002069136272578075
+      },
+      {
+        "hand": "63o",
+        "equity": 0.32333,
+        "ev": -1.1182991857597864,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002077195348735967
+      },
+      {
+        "hand": "53o",
+        "equity": 0.33501,
+        "ev": -1.0091460799686613,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002096032887403559
+      },
+      {
+        "hand": "43o",
+        "equity": 0.32823,
+        "ev": -1.0725072150083723,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002084535499281544
+      },
+      {
+        "hand": "33",
+        "equity": 0.49661,
+        "ev": 0.5010544248126572,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002223323867856509
+      },
+      {
+        "hand": "32s",
+        "equity": 0.34537,
+        "ev": -0.9123287703799579,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021112982767975425
+      },
+      {
+        "hand": "A2o",
+        "equity": 0.48762,
+        "ev": 0.4170401764340429,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002149936547096944
+      },
+      {
+        "hand": "K2o",
+        "equity": 0.40935,
+        "ev": -0.31441646656864164,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002119490833862675
+      },
+      {
+        "hand": "Q2o",
+        "equity": 0.35797,
+        "ev": -0.7945779884477513,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.002096696808017338
+      },
+      {
+        "hand": "J2o",
+        "equity": 0.33069,
+        "ev": -1.0495177766311323,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0020717307545543625
+      },
+      {
+        "hand": "T2o",
+        "equity": 0.31842,
+        "ev": -1.1641846095127337,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002059383134139411
+      },
+      {
+        "hand": "92o",
+        "equity": 0.31146,
+        "ev": -1.2292278985800473,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0020512770468053445
+      },
+      {
+        "hand": "82o",
+        "equity": 0.30378,
+        "ev": -1.3009998037577737,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0020395189199290346
+      },
+      {
+        "hand": "72o",
+        "equity": 0.29868,
+        "ev": -1.3486608345398572,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0020310311799066685
+      },
+      {
+        "hand": "62o",
+        "equity": 0.30573,
+        "ev": -1.2827764684587415,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0020451325124157278
+      },
+      {
+        "hand": "52o",
+        "equity": 0.31514,
+        "ev": -1.1948371940157207,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.002063157953336295
+      },
+      {
+        "hand": "42o",
+        "equity": 0.31001,
+        "ev": -1.2427785838024044,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.002053596928125591
+      },
+      {
+        "hand": "32o",
+        "equity": 0.30081,
+        "ev": -1.3287553452132221,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.002036381549463729
+      },
+      {
+        "hand": "22",
+        "equity": 0.47529,
+        "ev": 0.30181262554324106,
+        "heroAction": "Push",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.002219501484959367
+      }
+    ],
+    "bbCells": [
+      {
+        "hand": "AA",
+        "equity": 0.85348,
+        "ev": 7.069600000000001,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.001569995888447417
+      },
+      {
+        "hand": "AKs",
+        "equity": 0.67088,
+        "ev": 3.4176,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0020708660704462844
+      },
+      {
+        "hand": "AQs",
+        "equity": 0.65489,
+        "ev": 3.0977999999999994,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002093602020773869
+      },
+      {
+        "hand": "AJs",
+        "equity": 0.63687,
+        "ev": 2.737400000000001,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021149282542040067
+      },
+      {
+        "hand": "ATs",
+        "equity": 0.62737,
+        "ev": 2.5473999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002121444713527423
+      },
+      {
+        "hand": "A9s",
+        "equity": 0.59826,
+        "ev": 1.9651999999999994,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021461573958662388
+      },
+      {
+        "hand": "A8s",
+        "equity": 0.58473,
+        "ev": 1.6945999999999994,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002151048368164148
+      },
+      {
+        "hand": "A7s",
+        "equity": 0.57245,
+        "ev": 1.4489999999999998,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021541153066294027
+      },
+      {
+        "hand": "A6s",
+        "equity": 0.55481,
+        "ev": 1.0961999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021603959415376814
+      },
+      {
+        "hand": "A5s",
+        "equity": 0.55406,
+        "ev": 1.081199999999999,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021580647517786527
+      },
+      {
+        "hand": "A4s",
+        "equity": 0.54735,
+        "ev": 0.9469999999999992,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021583217362233886
+      },
+      {
+        "hand": "A3s",
+        "equity": 0.54251,
+        "ev": 0.850200000000001,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021588541430639123
+      },
+      {
+        "hand": "A2s",
+        "equity": 0.53168,
+        "ev": 0.6336000000000013,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002161994689267466
+      },
+      {
+        "hand": "AKo",
+        "equity": 0.65337,
+        "ev": 3.0673999999999992,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0020961251720292696
+      },
+      {
+        "hand": "KK",
+        "equity": 0.80049,
+        "ev": 6.009800000000002,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 1,
+        "equityStdError": 0.0017782796303081445
+      },
+      {
+        "hand": "KQs",
+        "equity": 0.60011,
+        "ev": 2.0022,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021578584024577936
+      },
+      {
+        "hand": "KJs",
+        "equity": 0.57898,
+        "ev": 1.579600000000001,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021722195015125094
+      },
+      {
+        "hand": "KTs",
+        "equity": 0.57034,
+        "ev": 1.4067999999999987,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021751184590284313
+      },
+      {
+        "hand": "K9s",
+        "equity": 0.54711,
+        "ev": 0.9421999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021827066321805236
+      },
+      {
+        "hand": "K8s",
+        "equity": 0.52417,
+        "ev": 0.4833999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002182272088496154
+      },
+      {
+        "hand": "K7s",
+        "equity": 0.51141,
+        "ev": 0.22820000000000107,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002176279155305963
+      },
+      {
+        "hand": "K6s",
+        "equity": 0.49814,
+        "ev": -0.03719999999999857,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021719173908100304
+      },
+      {
+        "hand": "K5s",
+        "equity": 0.49223,
+        "ev": -0.1554000000000002,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002170296464940888
+      },
+      {
+        "hand": "K4s",
+        "equity": 0.48305,
+        "ev": -0.3390000000000004,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021644508880898495
+      },
+      {
+        "hand": "K3s",
+        "equity": 0.47397,
+        "ev": -0.5206,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002163340560995346
+      },
+      {
+        "hand": "K2s",
+        "equity": 0.46676,
+        "ev": -0.6647999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021629136857286373
+      },
+      {
+        "hand": "AQo",
+        "equity": 0.638,
+        "ev": 2.76,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002114239674253608
+      },
+      {
+        "hand": "KQo",
+        "equity": 0.5798,
+        "ev": 1.596,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021728630022789137
+      },
+      {
+        "hand": "QQ",
+        "equity": 0.76185,
+        "ev": 5.237,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0018961707357907373
+      },
+      {
+        "hand": "QJs",
+        "equity": 0.53871,
+        "ev": 0.7742000000000004,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021955926604319415
+      },
+      {
+        "hand": "QTs",
+        "equity": 0.5252,
+        "ev": 0.5039999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021968149034259574
+      },
+      {
+        "hand": "Q9s",
+        "equity": 0.50264,
+        "ev": 0.052799999999999514,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.00219489338218037
+      },
+      {
+        "hand": "Q8s",
+        "equity": 0.47852,
+        "ev": -0.42960000000000065,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021888965296149444
+      },
+      {
+        "hand": "Q7s",
+        "equity": 0.46191,
+        "ev": -0.7618000000000009,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002184440082393992
+      },
+      {
+        "hand": "Q6s",
+        "equity": 0.45483,
+        "ev": -0.9033999999999995,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021768757883177336
+      },
+      {
+        "hand": "Q5s",
+        "equity": 0.44449,
+        "ev": -1.1102000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.7368421052631579,
+        "equityStdError": 0.002168863037938898
+      },
+      {
+        "hand": "Q4s",
+        "equity": 0.43729,
+        "ev": -1.254199999999999,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.631578947368421,
+        "equityStdError": 0.0021665509449029664
+      },
+      {
+        "hand": "Q3s",
+        "equity": 0.43146,
+        "ev": -1.3707999999999991,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.5263157894736843,
+        "equityStdError": 0.0021656267376404773
+      },
+      {
+        "hand": "Q2s",
+        "equity": 0.41996,
+        "ev": -1.6007999999999996,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.42105263157894735,
+        "equityStdError": 0.002156192234310064
+      },
+      {
+        "hand": "AJo",
+        "equity": 0.61795,
+        "ev": 2.359,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021366205215117306
+      },
+      {
+        "hand": "KJo",
+        "equity": 0.56099,
+        "ev": 1.2197999999999993,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021810546847777015
+      },
+      {
+        "hand": "QJo",
+        "equity": 0.51078,
+        "ev": 0.21560000000000024,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021997210294608153
+      },
+      {
+        "hand": "JJ",
+        "equity": 0.72255,
+        "ev": 4.4510000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0019929398852418312
+      },
+      {
+        "hand": "JTs",
+        "equity": 0.49525,
+        "ev": -0.09499999999999886,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.00220452850943665
+      },
+      {
+        "hand": "J9s",
+        "equity": 0.47543,
+        "ev": -0.4913999999999987,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002198300014206216
+      },
+      {
+        "hand": "J8s",
+        "equity": 0.45586,
+        "ev": -0.8827999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021920148965246865
+      },
+      {
+        "hand": "J7s",
+        "equity": 0.43583,
+        "ev": -1.2834000000000003,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.631578947368421,
+        "equityStdError": 0.002183767295018399
+      },
+      {
+        "hand": "J6s",
+        "equity": 0.41739,
+        "ev": -1.6522000000000006,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.42105263157894735,
+        "equityStdError": 0.0021716597523833243
+      },
+      {
+        "hand": "J5s",
+        "equity": 0.41485,
+        "ev": -1.7029999999999994,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.4144736842105262,
+        "equityStdError": 0.0021690052193742717
+      },
+      {
+        "hand": "J4s",
+        "equity": 0.40983,
+        "ev": -1.8034,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3070175438596492,
+        "equityStdError": 0.002166467468859358
+      },
+      {
+        "hand": "J3s",
+        "equity": 0.40123,
+        "ev": -1.9754000000000005,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.0021598803308657804
+      },
+      {
+        "hand": "J2s",
+        "equity": 0.39577,
+        "ev": -2.0846,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021537676096316256
+      },
+      {
+        "hand": "ATo",
+        "equity": 0.60085,
+        "ev": 2.0169999999999995,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002148948093732883
+      },
+      {
+        "hand": "KTo",
+        "equity": 0.54847,
+        "ev": 0.9694000000000003,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002185819923546943
+      },
+      {
+        "hand": "QTo",
+        "equity": 0.4995,
+        "ev": -0.009999999999999787,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002198383874084132
+      },
+      {
+        "hand": "JTo",
+        "equity": 0.46962,
+        "ev": -0.6075999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.00219950855164452
+      },
+      {
+        "hand": "TT",
+        "equity": 0.69639,
+        "ev": 3.9277999999999995,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0020476824016590956
+      },
+      {
+        "hand": "T9s",
+        "equity": 0.45903,
+        "ev": -0.8193999999999999,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021957289465032175
+      },
+      {
+        "hand": "T8s",
+        "equity": 0.44,
+        "ev": -1.1999999999999993,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.6842105263157895,
+        "equityStdError": 0.002190273029993959
+      },
+      {
+        "hand": "T7s",
+        "equity": 0.42374,
+        "ev": -1.5252,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.46783625730994155,
+        "equityStdError": 0.0021800879119122864
+      },
+      {
+        "hand": "T6s",
+        "equity": 0.41239,
+        "ev": -1.7522000000000002,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.0021745538235892516
+      },
+      {
+        "hand": "T5s",
+        "equity": 0.39805,
+        "ev": -2.0389999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.19736842105263155,
+        "equityStdError": 0.0021595178212611274
+      },
+      {
+        "hand": "T4s",
+        "equity": 0.39224,
+        "ev": -2.1552000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021542628588380993
+      },
+      {
+        "hand": "T3s",
+        "equity": 0.38744,
+        "ev": -2.2512,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002149813331884245
+      },
+      {
+        "hand": "T2s",
+        "equity": 0.38142,
+        "ev": -2.371600000000001,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021444970620994068
+      },
+      {
+        "hand": "A9o",
+        "equity": 0.57646,
+        "ev": 1.5291999999999994,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002163231600966292
+      },
+      {
+        "hand": "K9o",
+        "equity": 0.51849,
+        "ev": 0.3697999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002187866114085289
+      },
+      {
+        "hand": "Q9o",
+        "equity": 0.47825,
+        "ev": -0.4350000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002191468640135198
+      },
+      {
+        "hand": "J9o",
+        "equity": 0.44337,
+        "ev": -1.1326,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.8421052631578946,
+        "equityStdError": 0.0021861510577105467
+      },
+      {
+        "hand": "T9o",
+        "equity": 0.42619,
+        "ev": -1.4762000000000004,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.5263157894736843,
+        "equityStdError": 0.0021767490536873687
+      },
+      {
+        "hand": "99",
+        "equity": 0.6597,
+        "ev": 3.193999999999999,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021110678179884802
+      },
+      {
+        "hand": "98s",
+        "equity": 0.43458,
+        "ev": -1.308399999999999,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.631578947368421,
+        "equityStdError": 0.002188629770885309
+      },
+      {
+        "hand": "97s",
+        "equity": 0.42241,
+        "ev": -1.5518,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.0021801813919529807
+      },
+      {
+        "hand": "96s",
+        "equity": 0.40338,
+        "ev": -1.9323999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002165960604375526
+      },
+      {
+        "hand": "95s",
+        "equity": 0.39071,
+        "ev": -2.1858000000000004,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021563179060932187
+      },
+      {
+        "hand": "94s",
+        "equity": 0.37941,
+        "ev": -2.4117999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021423708439615823
+      },
+      {
+        "hand": "93s",
+        "equity": 0.37328,
+        "ev": -2.5343999999999998,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021361957070086
+      },
+      {
+        "hand": "92s",
+        "equity": 0.36543,
+        "ev": -2.6914000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021245254938859837
+      },
+      {
+        "hand": "A8o",
+        "equity": 0.56173,
+        "ev": 1.2345999999999986,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021645742883156017
+      },
+      {
+        "hand": "K8o",
+        "equity": 0.49739,
+        "ev": -0.052199999999999136,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021828098980857273
+      },
+      {
+        "hand": "Q8o",
+        "equity": 0.45325,
+        "ev": -0.9350000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002180798905831841
+      },
+      {
+        "hand": "J8o",
+        "equity": 0.42281,
+        "ev": -1.5437999999999992,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.4736842105263158,
+        "equityStdError": 0.002171411609660308
+      },
+      {
+        "hand": "T8o",
+        "equity": 0.41183,
+        "ev": -1.7634000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3609022556390977,
+        "equityStdError": 0.002171938159411397
+      },
+      {
+        "hand": "98o",
+        "equity": 0.40575,
+        "ev": -1.8849999999999998,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.0021683940575125574
+      },
+      {
+        "hand": "88",
+        "equity": 0.63667,
+        "ev": 2.7333999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021417791591009866
+      },
+      {
+        "hand": "87s",
+        "equity": 0.4216,
+        "ev": -1.5680000000000014,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.002179991708075273
+      },
+      {
+        "hand": "86s",
+        "equity": 0.41028,
+        "ev": -1.7943999999999996,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.002172763413263626
+      },
+      {
+        "hand": "85s",
+        "equity": 0.39161,
+        "ev": -2.1677999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021550928162148678
+      },
+      {
+        "hand": "84s",
+        "equity": 0.37963,
+        "ev": -2.407399999999999,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002142384899652993
+      },
+      {
+        "hand": "83s",
+        "equity": 0.35963,
+        "ev": -2.8073999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021192723015935836
+      },
+      {
+        "hand": "82s",
+        "equity": 0.35929,
+        "ev": -2.8141999999999996,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021190572729576046
+      },
+      {
+        "hand": "A7o",
+        "equity": 0.54713,
+        "ev": 0.9426000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002165725991297465
+      },
+      {
+        "hand": "K7o",
+        "equity": 0.48492,
+        "ev": -0.30160000000000053,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002174016191045499
+      },
+      {
+        "hand": "Q7o",
+        "equity": 0.42788,
+        "ev": -1.442400000000001,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.5789473684210527,
+        "equityStdError": 0.002160385951016426
+      },
+      {
+        "hand": "J7o",
+        "equity": 0.40362,
+        "ev": -1.9276,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.002158126748414292
+      },
+      {
+        "hand": "T7o",
+        "equity": 0.39286,
+        "ev": -2.1428000000000003,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.2526315789473684,
+        "equityStdError": 0.002153952923873678
+      },
+      {
+        "hand": "97o",
+        "equity": 0.39273,
+        "ev": -2.1453999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.0021559814255039727
+      },
+      {
+        "hand": "87o",
+        "equity": 0.38827,
+        "ev": -2.2346000000000004,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021526079105160627
+      },
+      {
+        "hand": "77",
+        "equity": 0.60268,
+        "ev": 2.0535999999999994,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002177850135483214
+      },
+      {
+        "hand": "76s",
+        "equity": 0.40946,
+        "ev": -1.8108000000000004,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0021740617973953678
+      },
+      {
+        "hand": "75s",
+        "equity": 0.40442,
+        "ev": -1.9116,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002166467895830186
+      },
+      {
+        "hand": "74s",
+        "equity": 0.38184,
+        "ev": -2.3632,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021461725021834064
+      },
+      {
+        "hand": "73s",
+        "equity": 0.36599,
+        "ev": -2.6802,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021280547385674566
+      },
+      {
+        "hand": "72s",
+        "equity": 0.34469,
+        "ev": -3.1062000000000003,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002099181795196449
+      },
+      {
+        "hand": "A6o",
+        "equity": 0.53067,
+        "ev": 0.6133999999999986,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021643892241494534
+      },
+      {
+        "hand": "K6o",
+        "equity": 0.47059,
+        "ev": -0.5882000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021677857421573002
+      },
+      {
+        "hand": "Q6o",
+        "equity": 0.41772,
+        "ev": -1.6456,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.42105263157894735,
+        "equityStdError": 0.002151021285308771
+      },
+      {
+        "hand": "J6o",
+        "equity": 0.38227,
+        "ev": -2.3545999999999996,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021369567786189486
+      },
+      {
+        "hand": "T6o",
+        "equity": 0.37584,
+        "ev": -2.4832,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002135644424416703
+      },
+      {
+        "hand": "96o",
+        "equity": 0.37379,
+        "ev": -2.5241999999999996,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002136448456256346
+      },
+      {
+        "hand": "86o",
+        "equity": 0.37832,
+        "ev": -2.4336,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021408342335230697
+      },
+      {
+        "hand": "76o",
+        "equity": 0.37926,
+        "ev": -2.4148000000000005,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021430653052527475
+      },
+      {
+        "hand": "66",
+        "equity": 0.58078,
+        "ev": 1.6155999999999988,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002195219399459707
+      },
+      {
+        "hand": "65s",
+        "equity": 0.39625,
+        "ev": -2.075,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021600722368109275
+      },
+      {
+        "hand": "64s",
+        "equity": 0.38857,
+        "ev": -2.2285999999999992,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021511530980367305
+      },
+      {
+        "hand": "63s",
+        "equity": 0.36977,
+        "ev": -2.6046000000000005,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021319929291339123
+      },
+      {
+        "hand": "62s",
+        "equity": 0.35194,
+        "ev": -2.9612000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021087090034125674
+      },
+      {
+        "hand": "A5o",
+        "equity": 0.53199,
+        "ev": 0.6397999999999993,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021619727751582838
+      },
+      {
+        "hand": "K5o",
+        "equity": 0.45582,
+        "ev": -0.8835999999999995,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021571406113446434
+      },
+      {
+        "hand": "Q5o",
+        "equity": 0.41197,
+        "ev": -1.7606000000000002,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.0021468596978217376
+      },
+      {
+        "hand": "J5o",
+        "equity": 0.38197,
+        "ev": -2.3606000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021369533718343663
+      },
+      {
+        "hand": "T5o",
+        "equity": 0.36263,
+        "ev": -2.7474,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002119240308598747
+      },
+      {
+        "hand": "95o",
+        "equity": 0.35936,
+        "ev": -2.8127999999999993,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021165768131461986
+      },
+      {
+        "hand": "85o",
+        "equity": 0.35914,
+        "ev": -2.8171999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021160006515063136
+      },
+      {
+        "hand": "75o",
+        "equity": 0.36644,
+        "ev": -2.6712000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002124882309798971
+      },
+      {
+        "hand": "65o",
+        "equity": 0.3681,
+        "ev": -2.638,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021284121787774227
+      },
+      {
+        "hand": "55",
+        "equity": 0.56121,
+        "ev": 1.2241999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.00220854347280859
+      },
+      {
+        "hand": "54s",
+        "equity": 0.38824,
+        "ev": -2.2352000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002152553534231926
+      },
+      {
+        "hand": "53s",
+        "equity": 0.37258,
+        "ev": -2.548399999999999,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002134753853604745
+      },
+      {
+        "hand": "52s",
+        "equity": 0.35844,
+        "ev": -2.831200000000001,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021166730815359
+      },
+      {
+        "hand": "A4o",
+        "equity": 0.52201,
+        "ev": 0.44019999999999904,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021627539730850022
+      },
+      {
+        "hand": "K4o",
+        "equity": 0.45183,
+        "ev": -0.9634,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002150996410436604
+      },
+      {
+        "hand": "Q4o",
+        "equity": 0.39685,
+        "ev": -2.0630000000000006,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.3157894736842105,
+        "equityStdError": 0.0021348987577527226
+      },
+      {
+        "hand": "J4o",
+        "equity": 0.37168,
+        "ev": -2.5664,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.15789473684210525,
+        "equityStdError": 0.002125739854121042
+      },
+      {
+        "hand": "T4o",
+        "equity": 0.35914,
+        "ev": -2.8171999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002115811603421917
+      },
+      {
+        "hand": "94o",
+        "equity": 0.34107,
+        "ev": -3.1786000000000003,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002091892115347358
+      },
+      {
+        "hand": "84o",
+        "equity": 0.33929,
+        "ev": -3.2142,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002087686060369646
+      },
+      {
+        "hand": "74o",
+        "equity": 0.34543,
+        "ev": -3.0914,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020972721027576417
+      },
+      {
+        "hand": "64o",
+        "equity": 0.35249,
+        "ev": -2.9501999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021059450843015737
+      },
+      {
+        "hand": "54o",
+        "equity": 0.36143,
+        "ev": -2.7714000000000008,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021196596333230536
+      },
+      {
+        "hand": "44",
+        "equity": 0.52996,
+        "ev": 0.5991999999999997,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0022188164482283383
+      },
+      {
+        "hand": "43s",
+        "equity": 0.36864,
+        "ev": -2.6271999999999993,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021307233062122714
+      },
+      {
+        "hand": "42s",
+        "equity": 0.35133,
+        "ev": -2.9734000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002108063922339646
+      },
+      {
+        "hand": "A3o",
+        "equity": 0.5114,
+        "ev": 0.22799999999999976,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.0021617340867658165
+      },
+      {
+        "hand": "K3o",
+        "equity": 0.44504,
+        "ev": -1.0991999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.7894736842105262,
+        "equityStdError": 0.0021465973366242936
+      },
+      {
+        "hand": "Q3o",
+        "equity": 0.39428,
+        "ev": -2.1144,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.26315789473684215,
+        "equityStdError": 0.0021315619866966247
+      },
+      {
+        "hand": "J3o",
+        "equity": 0.3673,
+        "ev": -2.654,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.10526315789473686,
+        "equityStdError": 0.0021200717190892108
+      },
+      {
+        "hand": "T3o",
+        "equity": 0.35158,
+        "ev": -2.9684,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021060671362460523
+      },
+      {
+        "hand": "93o",
+        "equity": 0.33789,
+        "ev": -3.2421999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020848966146737053
+      },
+      {
+        "hand": "83o",
+        "equity": 0.32598,
+        "ev": -3.4804000000000004,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020667429014089803
+      },
+      {
+        "hand": "73o",
+        "equity": 0.33022,
+        "ev": -3.3956,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002074652046879744
+      },
+      {
+        "hand": "63o",
+        "equity": 0.33296,
+        "ev": -3.3408000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002078037327090795
+      },
+      {
+        "hand": "53o",
+        "equity": 0.33917,
+        "ev": -3.2165999999999997,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020886506340768015
+      },
+      {
+        "hand": "43o",
+        "equity": 0.33482,
+        "ev": -3.3035999999999994,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002081921718019388
+      },
+      {
+        "hand": "33",
+        "equity": 0.50775,
+        "ev": 0.15500000000000114,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002221800503634284
+      },
+      {
+        "hand": "32s",
+        "equity": 0.34628,
+        "ev": -3.0744000000000007,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021004026913497603
+      },
+      {
+        "hand": "A2o",
+        "equity": 0.50824,
+        "ev": 0.1647999999999996,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.00216373188789962
+      },
+      {
+        "hand": "K2o",
+        "equity": 0.43486,
+        "ev": -1.3027999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.6271929824561403,
+        "equityStdError": 0.002144067990654907
+      },
+      {
+        "hand": "Q2o",
+        "equity": 0.38636,
+        "ev": -2.2728,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.21052631578947373,
+        "equityStdError": 0.0021227362361307548
+      },
+      {
+        "hand": "J2o",
+        "equity": 0.35786,
+        "ev": -2.8427999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0021100268842526738
+      },
+      {
+        "hand": "T2o",
+        "equity": 0.34375,
+        "ev": -3.125,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020942078368990226
+      },
+      {
+        "hand": "92o",
+        "equity": 0.33014,
+        "ev": -3.3971999999999998,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020733638331830945
+      },
+      {
+        "hand": "82o",
+        "equity": 0.32142,
+        "ev": -3.5716,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020578795808713847
+      },
+      {
+        "hand": "72o",
+        "equity": 0.31231,
+        "ev": -3.7538,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020402040404455955
+      },
+      {
+        "hand": "62o",
+        "equity": 0.31491,
+        "ev": -3.7017999999999995,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.0020465135236181673
+      },
+      {
+        "hand": "52o",
+        "equity": 0.323,
+        "ev": -3.54,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002062305763484465
+      },
+      {
+        "hand": "42o",
+        "equity": 0.31793,
+        "ev": -3.6414,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.002052655492256652
+      },
+      {
+        "hand": "32o",
+        "equity": 0.30926,
+        "ev": -3.8148,
+        "heroAction": "Fold",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0,
+        "equityStdError": 0.00203839352161524
+      },
+      {
+        "hand": "22",
+        "equity": 0.47946,
+        "ev": -0.41080000000000005,
+        "heroAction": "Call",
+        "opponentAction": "\u2014",
+        "samples": 50000,
+        "actionFrequency": 0.9473684210526314,
+        "equityStdError": 0.002218301283687972
+      }
+    ],
+    "bestResponseSteps": 18,
+    "converged": true,
+    "stopReason": "AggregateStability",
+    "history": [
+      {
+        "step": 1,
+        "foldProbability": 0.6689291101055808,
+        "pushShare": 1
+      },
+      {
+        "step": 2,
+        "foldProbability": 0.561588738059325,
+        "pushShare": 0.9698340874811511
+      },
+      {
+        "step": 3,
+        "foldProbability": 0.5109351432880844,
+        "pushShare": 0.8861236802413273
+      },
+      {
+        "step": 4,
+        "foldProbability": 0.4879336349924597,
+        "pushShare": 0.8232277526395162
+      },
+      {
+        "step": 5,
+        "foldProbability": 0.47931121166415314,
+        "pushShare": 0.7767722473604837
+      },
+      {
+        "step": 6,
+        "foldProbability": 0.4777059541765437,
+        "pushShare": 0.7401422107304533
+      },
+      {
+        "step": 7,
+        "foldProbability": 0.4811256553903609,
+        "pushShare": 0.7100301659125189
+      },
+      {
+        "step": 8,
+        "foldProbability": 0.48468920331664733,
+        "pushShare": 0.6862326127032073
+      },
+      {
+        "step": 9,
+        "foldProbability": 0.4893458066987534,
+        "pushShare": 0.6663273001508208
+      },
+      {
+        "step": 10,
+        "foldProbability": 0.4944964621435174,
+        "pushShare": 0.650315370903597
+      },
+      {
+        "step": 11,
+        "foldProbability": 0.49929144022281136,
+        "pushShare": 0.6369720965309187
+      },
+      {
+        "step": 12,
+        "foldProbability": 0.5043349226607167,
+        "pushShare": 0.6256816336002
+      },
+      {
+        "step": 13,
+        "foldProbability": 0.5098968647287955,
+        "pushShare": 0.6160040939452583
+      },
+      {
+        "step": 14,
+        "foldProbability": 0.5149183206045939,
+        "pushShare": 0.6074876104287986
+      },
+      {
+        "step": 15,
+        "foldProbability": 0.5195006314491608,
+        "pushShare": 0.6001568896789485
+      },
+      {
+        "step": 16,
+        "foldProbability": 0.5240761865329339,
+        "pushShare": 0.5940213189348008
+      },
+      {
+        "step": 17,
+        "foldProbability": 0.5286461118160455,
+        "pushShare": 0.5879992268400442
+      },
+      {
+        "step": 18,
+        "foldProbability": 0.5327349923325129,
+        "pushShare": 0.5832285998466906
+      }
+    ]
   }
 ]

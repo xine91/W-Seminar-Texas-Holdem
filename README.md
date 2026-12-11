@@ -20,3 +20,5 @@ Anschließend `http://localhost:5185` im Browser öffnen. Zum Beenden im Termina
 --Daten:
 
 Simulationsergebnisse werden standardmäßig unter `W Seminar/Data` gespeichert. Das Verzeichnis muss für die Anwendung beschreibbar sein. Wenn noch keine Simulationsergebnisse vorhanden sind, werden beim Start im Hintergrund Beispieldaten erzeugt. Die Einstellungen dafür stehen in `W Seminar/appsettings.json` unter `PokerSim`.
+
+Produktionslink: https://w-seminar-texas-holdem-production.up.railway.app/

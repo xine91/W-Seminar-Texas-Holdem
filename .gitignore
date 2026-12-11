@@ -1,3 +1,4 @@
 /W Seminar.Tests/
 bin/
 obj/
+.vs/
