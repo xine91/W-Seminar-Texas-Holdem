@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>W_Seminar</RootNamespace>
+    <AssemblyName>WSeminar</AssemblyName>
   </PropertyGroup>
 
 </Project>
