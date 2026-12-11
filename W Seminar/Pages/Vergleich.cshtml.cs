@@ -8,6 +8,13 @@ namespace W_Seminar.Pages;
 public sealed class VergleichModel : PageModel
 {
     private const string NashFileName = "chen_ankenman_jamfold_SB_BB.json";
+    private static readonly IReadOnlyDictionary<int, string> PreferredRunIdsByStack = new Dictionary<int, string>
+    {
+        [5] = "B2",
+        [10] = "B1",
+        [15] = "B3"
+    };
+
     private readonly ScenarioResultStore _scenarioStore;
     private readonly IWebHostEnvironment _environment;
 
@@ -52,8 +59,17 @@ public sealed class VergleichModel : PageModel
                 : AvailableStacks[0];
             SelectedStack = effectiveStack;
 
-            SelectedSimulationRecord = records.FirstOrDefault(record =>
-                (int)Math.Round(record.Parameters.Stack!.Value) == effectiveStack);
+            var recordsForStack = records
+                .Where(record => (int)Math.Round(record.Parameters.Stack!.Value) == effectiveStack)
+                .ToList();
+
+            if (PreferredRunIdsByStack.TryGetValue(effectiveStack, out var preferredRunId))
+            {
+                SelectedSimulationRecord = recordsForStack.FirstOrDefault(record =>
+                    string.Equals(record.RunId, preferredRunId, StringComparison.OrdinalIgnoreCase));
+            }
+
+            SelectedSimulationRecord ??= recordsForStack.FirstOrDefault();
 
             var nashData = LoadNashData();
             NashSbCells = BuildNashMatrix(nashData.Push, effectiveStack, "Push", "Fold");

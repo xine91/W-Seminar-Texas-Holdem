@@ -24,20 +24,32 @@ public sealed class DeltaModel : PageModel
     [BindProperty(SupportsGet = true)]
     public string? SelectedRunId { get; set; }
 
+    [BindProperty(SupportsGet = true)]
+    public string SelectedFilter { get; set; } = FilterAll;
+
     public IReadOnlyList<int> AvailableStacks { get; private set; } = Array.Empty<int>();
     public IReadOnlyList<ScenarioRunRecord> AvailableRuns { get; private set; } = Array.Empty<ScenarioRunRecord>();
     public ScenarioRunRecord? SelectedRecord { get; private set; }
     public IReadOnlyList<DeltaRow> SbRows { get; private set; } = Array.Empty<DeltaRow>();
     public IReadOnlyList<DeltaRow> BbRows { get; private set; } = Array.Empty<DeltaRow>();
+    public IReadOnlyList<DeltaRow> FilteredSbRows => ApplyFilter(SbRows, SelectedFilter);
+    public IReadOnlyList<DeltaRow> FilteredBbRows => ApplyFilter(BbRows, SelectedFilter);
     public int SbMatchCount { get; private set; }
     public int BbMatchCount { get; private set; }
     public bool HasBbAnalysis { get; private set; }
     public string? ErrorMessage { get; private set; }
 
+    private const string FilterAll = "all";
+    private const string FilterDiff = "diff";
+    private const string FilterIndifferent = "indifferent";
+    private const string FilterDiffOrIndifferent = "diff-or-indifferent";
+
     public void OnGet()
     {
         try
         {
+            SelectedFilter = NormalizeFilter(SelectedFilter);
+
             var records = _scenarioStore.LoadAll()
                 .Where(r => r.Scenario == "B" && r.Parameters.Stack.HasValue)
                 .OrderByDescending(r => r.TimestampUtc)
@@ -133,6 +145,37 @@ public sealed class DeltaModel : PageModel
 
     public string FormatTimestamp(DateTime timestamp)
         => timestamp.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss");
+
+    private static string NormalizeFilter(string? filter)
+        => filter?.ToLowerInvariant() switch
+        {
+            FilterDiff => FilterDiff,
+            FilterIndifferent => FilterIndifferent,
+            FilterDiffOrIndifferent => FilterDiffOrIndifferent,
+            _ => FilterAll
+        };
+
+    private static IReadOnlyList<DeltaRow> ApplyFilter(IReadOnlyList<DeltaRow> rows, string filter)
+    {
+        if (rows.Count == 0)
+            return rows;
+
+        var normalized = NormalizeFilter(filter);
+        if (normalized == FilterAll)
+            return rows;
+
+        return rows.Where(row => normalized switch
+            {
+                FilterDiff => !row.ActionMatch,
+                FilterIndifferent => IsIndifferent(row),
+                FilterDiffOrIndifferent => !row.ActionMatch || IsIndifferent(row),
+                _ => true
+            })
+            .ToList();
+    }
+
+    private static bool IsIndifferent(DeltaRow row)
+        => string.Equals(row.SimulationAction, "Indifferent", StringComparison.OrdinalIgnoreCase);
 
     private NashData LoadNashData()
     {

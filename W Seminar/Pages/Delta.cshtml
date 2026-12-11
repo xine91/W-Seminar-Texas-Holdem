@@ -30,6 +30,15 @@
                 }
             </select>
         </div>
+        <div class="col-auto">
+            <label asp-for="SelectedFilter" class="form-label">Filter</label>
+            <select asp-for="SelectedFilter" class="form-select" onchange="this.form.submit()">
+                <option value="all">Alle Hände</option>
+                <option value="diff">Nur Abweichungen</option>
+                <option value="indifferent">Nur Indifferent</option>
+                <option value="diff-or-indifferent">Abweichungen + Indifferent</option>
+            </select>
+        </div>
     </form>
 
     @if (Model.ErrorMessage is { } error)
@@ -67,25 +76,34 @@
                     </tr>
                 </thead>
                 <tbody>
-                    @foreach (var row in Model.SbRows)
+                    @if (!Model.FilteredSbRows.Any())
                     {
                         <tr>
-                            <td><code>@row.Hand</code></td>
-                            <td>@row.NashAction</td>
-                            <td>@row.SimulationAction</td>
-                            <td>
-                                @if (row.ActionMatch)
-                                {
-                                    <span class="badge bg-success">Match</span>
-                                }
-                                else
-                                {
-                                    <span class="badge bg-danger">Diff</span>
-                                }
-                            </td>
-                            <td>@row.SimulationEv.ToString("+0.000;-0.000;0.000")</td>
-                            <td>@row.DeltaEvToNash.ToString("+0.000;-0.000;0.000")</td>
+                            <td colspan="6" class="text-muted">Keine Hände für den gewählten Filter.</td>
                         </tr>
+                    }
+                    else
+                    {
+                        @foreach (var row in Model.FilteredSbRows)
+                        {
+                            <tr>
+                                <td><code>@row.Hand</code></td>
+                                <td>@row.NashAction</td>
+                                <td>@row.SimulationAction</td>
+                                <td>
+                                    @if (row.ActionMatch)
+                                    {
+                                        <span class="badge bg-success">Match</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Diff</span>
+                                    }
+                                </td>
+                                <td>@row.SimulationEv.ToString("+0.000;-0.000;0.000")</td>
+                                <td>@row.DeltaEvToNash.ToString("+0.000;-0.000;0.000")</td>
+                            </tr>
+                        }
                     }
                 </tbody>
             </table>
@@ -111,25 +129,34 @@
                         </tr>
                     </thead>
                     <tbody>
-                        @foreach (var row in Model.BbRows)
+                        @if (!Model.FilteredBbRows.Any())
                         {
                             <tr>
-                                <td><code>@row.Hand</code></td>
-                                <td>@row.NashAction</td>
-                                <td>@row.SimulationAction</td>
-                                <td>
-                                    @if (row.ActionMatch)
-                                    {
-                                        <span class="badge bg-success">Match</span>
-                                    }
-                                    else
-                                    {
-                                        <span class="badge bg-danger">Diff</span>
-                                    }
-                                </td>
-                                <td>@row.SimulationEv.ToString("+0.000;-0.000;0.000")</td>
-                                <td>@row.DeltaEvToNash.ToString("+0.000;-0.000;0.000")</td>
+                                <td colspan="6" class="text-muted">Keine Hände für den gewählten Filter.</td>
                             </tr>
+                        }
+                        else
+                        {
+                            @foreach (var row in Model.FilteredBbRows)
+                            {
+                                <tr>
+                                    <td><code>@row.Hand</code></td>
+                                    <td>@row.NashAction</td>
+                                    <td>@row.SimulationAction</td>
+                                    <td>
+                                        @if (row.ActionMatch)
+                                        {
+                                            <span class="badge bg-success">Match</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Diff</span>
+                                        }
+                                    </td>
+                                    <td>@row.SimulationEv.ToString("+0.000;-0.000;0.000")</td>
+                                    <td>@row.DeltaEvToNash.ToString("+0.000;-0.000;0.000")</td>
+                                </tr>
+                            }
                         }
                     </tbody>
                 </table>
